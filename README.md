@@ -1,1 +1,1 @@
-# Vorislar-darslari-7-IT.
+# Vorislar-darslari-7-IT..
